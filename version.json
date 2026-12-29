@@ -1,6 +1,10 @@
 {
-  "version": "1.4.0",
+  "version": "1.7.0",
   "notes": [
-    "The app tells you when a new version is ready."
+    "Animals: record milk, eggs, costs and sales for cows, goats, sheep, chickens and more.",
+    "See the profit of crops and animals together for the year, and send it as a PDF.",
+    "Name your cows and see which one gives the most milk.",
+    "Record treatments and serving, with reminders for the next dose, heat and birth.",
+    "Farmers who keep no animals can hide this part."
   ]
 }
