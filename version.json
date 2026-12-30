@@ -1,6 +1,7 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "notes": [
+    "Reminders now have their own sound, and vibrate. Open the app once after updating.",
     "The app now asks before a reminder is removed, so a wrong tap does not lose it.",
     "Animals: record milk, eggs, costs and sales for cows, goats, sheep, chickens and more.",
     "See the profit of crops and animals together for the year, and send it as a PDF.",
